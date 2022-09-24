@@ -1,6 +1,6 @@
 # Config file
 
-To configure the bot, you will need to locate the file `config_template.json` and, optionally, rename it as `config.json`.
+To configure the bot, you will need to locate the file `config_template.json` and, optionally, rename it as `config.json`.  
 The code will automatically check the existance of the file `config.json`, and use it as your main config file.
 
 ## Config fields
@@ -60,9 +60,24 @@ This will log any [event](https://discord.js.org/#/docs/discord.js/v13/typedef/E
 > Put the channel id where you want all the server's logs.
 * Enable / Disable any event you want in that channel by changing the value from _true_ to _false_ accordingly.
 
+### Database
+The bot uses **SQLite3**, so you will only need to choose the file name you want to use.
+
+### Status module
+This will change the current status of the bot's account
+
 ## Twitch integration
 
-With this twitch APIs integration, you will be able to check if a user is live or not, and send messages in a specific channel with a tag or not.
+With this twitch APIs integration, you will be able to check if a user is live or not, and send messages in a specific channel with a tag or not.  
+Remember that you need to create a twitch application from [here](https://dev.twitch.tv/console/apps) first.  
+**Never show your Client ID or Client Secret to anyone you don't trust (with your own life LMAO)**
+
+### Main paramaters
+* "clientId"
+> To get this value you will need to create a twitch application and this corresponds to the "Client ID" field on the tiwtch developers website.
+* "clientSecret"
+> To get this value you will need to create a twitch application and this corresponds to the "Client Secret" field on the tiwtch developers website.  
+Keep in mind that you wont be able to recover the secret once the twitch developers website is closed.
 
 ### Configuration
 * "checkEveryMinutes"
@@ -75,3 +90,5 @@ With this twitch APIs integration, you will be able to check if a user is live o
 > This will be the twitch channel name that you want to check every TOT. minutes.
 * "channelNames.tag"
 > This value will tell the bot if you want to tag the role you choose, every time this channel goes live.
+* "defaultMessage"
+> This is the message that will be sent on the configured channel, right before the embed showing all the data of the channel's live stream.
