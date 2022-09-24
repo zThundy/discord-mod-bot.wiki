@@ -13,14 +13,14 @@ The main parameter you will need to edit for a correct setup of the bot are:
 1. "token" -> This is the token of your discord developer application.
 2. "guildId" -> This is your server id, so that the bot will automatically leave any other guild it will be added into.
 
-# Role assigner
+### Role assigner
 
 This module will add a role to someone, everytime they join the server
 
 **Fields**
 1. "userRole" -> This will need to be the id of the role you want to automatically assigned.
 
-# User count
+### User count
 
 This module is a counter of how many users are in your discord, not counting bots.
 
