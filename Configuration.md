@@ -59,3 +59,19 @@ This will log any [event](https://discord.js.org/#/docs/discord.js/v13/typedef/E
 * "channelId"
 > Put the channel id where you want all the server's logs.
 * Enable / Disable any event you want in that channel by changing the value from _true_ to _false_ accordingly.
+
+## Twitch integration
+
+With this twitch APIs integration, you will be able to check if a user is live or not, and send messages in a specific channel with a tag or not.
+
+### Configuration
+* "checkEveryMinutes"
+> This NEEDS to be a number, and indicates the check treshold of every twitch channel. Keep in mind that more twitch channels you are checking, the higher this configuration will need to be, or the twitch APIs will block your web requests.
+* "discordChannelId"
+> This will be the text channel id where the notifications will be sent.
+* "tagRole"
+> Putting a role id here, will let the bot tag that role, if told to do so, every time a user goes live.
+* "channelNames.name"
+> This will be the twitch channel name that you want to check every TOT. minutes.
+* "channelNames.tag"
+> This value will tell the bot if you want to tag the role you choose, every time this channel goes live.
