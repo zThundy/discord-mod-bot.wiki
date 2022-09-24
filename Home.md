@@ -11,5 +11,9 @@
 
 This open source project is a node package made to have a personal discord bot to play music from youtube and spotify.
 
+### **Table of content***
+* [Commands](https://github.com/zThundy/discord-mod-bot/wiki/Commands)
+* [Configuration](https://github.com/zThundy/discord-mod-bot/wiki/Configuration)
+
 ## License
 [MIT](https://choosealicense.com/licenses/mit/)
