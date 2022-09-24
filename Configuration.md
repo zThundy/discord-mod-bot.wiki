@@ -10,21 +10,52 @@ The code will automatically check the existance of the file `config.json`, and u
 The main parameter you will need to edit for a correct setup of the bot are:
 
 **Fields**
-1. "token" -> This is the token of your discord developer application.
-2. "guildId" -> This is your server id, so that the bot will automatically leave any other guild it will be added into.
+* "token" 
+> This is the token of your discord developer application.
+* "guildId"
+> This is your server id, so that the bot will automatically leave any other guild it will be added into.
 
 ### Role assigner
 
 This module will add a role to someone, everytime they join the server
 
 **Fields**
-1. "userRole" -> This will need to be the id of the role you want to automatically assigned.
+* "userRole"
+> This will need to be the id of the role you want to automatically assigned.
 
 ### User count
 
 This module is a counter of how many users are in your discord, not counting bots.
 
 **Fields**
-1. "checkEveryMinutes" -> This NEEDS to be a number, and indicates the update treshold of the channel. Please leave it as a high number (like 10) so that the discord API does not get mad at you for updating a channel to quickly
-2. "channelId" -> This will be the id of the channel the bot will edit.
-3. "channelName" -> This will be the name of the channel. Keep in mind that the `{0}` variable will be replaced with the number of users in your server.
+* "checkEveryMinutes"
+> This NEEDS to be a number, and indicates the update treshold of the channel. Please leave it as a high number (like 10) so that the discord API does not get mad at you for updating a channel to quickly
+* "channelId"
+> This will be the id of the channel the bot will edit.
+* "channelName"
+> This will be the name of the channel. Keep in mind that the `{0}` variable will be replaced with the number of users in your server.
+
+### User reactions
+
+This module is a reaction roles system to let your server's users assign themself roles of any kind.
+
+### Word filter
+
+This is a **WIP** module that will filter and remove any of the words present in this free [WordList](https://raw.githubusercontent.com/turalus/encycloDB/master/Dirty%20Words/DirtyWords.json) on github.
+
+### Nicknames
+
+This **WIP** module, will replace the name of any user with your configured prefix + nickname, depending on the role they have.
+
+* "roles.ROLE_ID_HERE"
+> You will need to replace the ROLE_ID_HERE field, with your role id that the bot will check if a user have or not.
+* "roles.PREFIX_HERE"
+> Replace the PREFIX_HERE field with the prefix you want to be associated with the role of your choice.
+
+### Logger module
+
+This module is strictly made for **ADMINISTRATION** purposes.
+This will log any [event](https://discord.js.org/#/docs/discord.js/v13/typedef/Events) received from the discord APIs.
+* "channelId"
+> Put the channel id where you want all the server's logs.
+* Enable / Disable any event you want in that channel by changing the value from _true_ to _false_ accordingly.
