@@ -1,11 +1,11 @@
-## Config file
+# Config file
 
 To configure the bot, you will need to locate the file `config_template.json` and, optionally, rename it as `config.json`.
 The code will automatically check the existance of the file `config.json`, and use it as your main config file.
 
 ## Config fields
 
-# Main parameters
+### Main parameters
 
 The main parameter you will need to edit for a correct setup of the bot are:
 
