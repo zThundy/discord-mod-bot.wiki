@@ -16,3 +16,8 @@ E.G. `@ModBot reaction add @Role1 😀 @Role2 😃`
 > This will remove a reaction role message.
 * **Usage**
 Just reply to the reaction role message you want to delete.
+
+## Logger
+
+* "logger set"
+> This command will set the channel where it's executed, as the logging channel for the guild.
